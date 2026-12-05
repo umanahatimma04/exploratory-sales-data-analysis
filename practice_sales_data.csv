@@ -1,0 +1,62 @@
+order_id,order_date,customer_name,city,product,quantity,unit_price,payment_method
+1001,2026-01-03,Ada Okafor,Lagos,Wireless Mouse,2.0,8500.0,Card
+1002,2026-01-04,Tunde Bello,Abuja,Keyboard,1.0,14500.0,Transfer
+1003,2026-01-05,Mariam Yusuf,Ilorin,USB Cable,3.0,2500.0,Cash
+1004,2026-01-06,Chika Nwosu,Enugu,Laptop Stand,1.0,12000.0,Card
+1005,2026-01-08,Samuel James,Lagos,Headphones,2.0,18000.0,Transfer
+1006,2026-01-10,Zainab Musa,Kano,Flash Drive,4.0,4500.0,Cash
+1007,2026-01-12,Peter Ade,Ibadan,Wireless Mouse,1.0,8500.0,Transfer
+1008,2026-01-14, grace eze ,Abuja,Webcam,1.0,22000.0,Card
+1009,2026-01-17,David Obi,Lagos,Keyboard,2.0,14500.0,Transfer
+1010,2026-01-20,Aisha Lawal,Ilorin,Headphones,1.0,18000.0,Cash
+1011,2026-02-02,Kemi Adebayo,Lagos,Laptop Stand,2.0,12000.0,Card
+1012,2026-02-04,Ibrahim Sani,Kano,USB Cable,5.0,2500.0,Transfer
+1013,2026-02-06,Ngozi Okeke,Enugu,Webcam,1.0,22000.0,Cash
+1014,2026-02-08,Emeka Udo,Abuja,Flash Drive,3.0,4500.0,Card
+1015,2026-02-10,Fatima Ali,lagos,Wireless Mouse,2.0,8500.0,Transfer
+1016,2026-02-12,John Ojo,Ibadan,Keyboard,1.0,14500.0,Cash
+1017,2026-02-15,Bisi Akin,Ilorin,Headphones,2.0,18000.0,Card
+1018,2026-02-18,Musa Garba,Kano,Laptop Stand,1.0,12000.0,Transfer
+1019,2026-02-21,Rita James,Enugu,USB Cable,4.0,2500.0,Cash
+1020,2026-02-24,Ola Fash,Lagos,Webcam,2.0,22000.0,Card
+1021,2026-03-01,Ada Okafor,Lagos,Keyboard,1.0,14500.0,Transfer
+1022,2026-03-03,Tunde Bello,Abuja,Wireless Mouse,3.0,8500.0,Cash
+1023,2026-03-05,Mariam Yusuf,Ilorin,Flash Drive,2.0,4500.0,TRANSFER
+1024,2026-03-07,Chika Nwosu,Enugu,Headphones,1.0,18000.0,Transfer
+1025,2026-03-09,Samuel James,Lagos,USB Cable,6.0,2500.0,Cash
+1026,2026-03-11,Zainab Musa,Kano,Webcam,1.0,22000.0,Card
+1027,2026-03-14,Peter Ade,Ibadan,Laptop Stand,2.0,12000.0,Transfer
+1028,2026-03-17,Grace Eze,Abuja,Keyboard,2.0,14500.0,Cash
+1029,2026-03-20,David Obi,Lagos,Wireless Mouse,1.0,8500.0,Card
+1030,2026-03-23,Aisha Lawal,Ilorin,Headphones,1.0,18000.0,Transfer
+1031,2026-04-02,Kemi Adebayo,Lagos,Webcam,1.0,22000.0,Card
+1032,2026-04-04,Ibrahim Sani,Kano,Keyboard,2.0,,Transfer
+1033,2026-04-06,Ngozi Okeke,Enugu,Laptop Stand,1.0,12000.0,Cash
+1034,2026-04-08,Emeka Udo,Abuja,USB Cable,4.0,2500.0,Card
+1035,2026-04-10,Fatima Ali,Lagos,Headphones,2.0,18000.0,Transfer
+1036,2026-04-12,John Ojo,Ibadan,Flash Drive,5.0,4500.0,Cash
+1037,2026-04-15,Bisi Akin,Ilorin,Wireless Mouse,2.0,8500.0,Card
+1038,2026-04-18,Musa Garba,Kano,Webcam,1.0,22000.0,Transfer
+1039,2026-04-21,Rita James,Enugu,Keyboard,1.0,14500.0,Cash
+1040,2026-04-24,Ola Fash,Lagos,Laptop Stand,2.0,12000.0,Card
+1041,2026-05-01,Ada Okafor,Lagos,USB Cable,5.0,2500.0,Transfer
+1042,2026-05-03,Tunde Bello,Abuja,Headphones,1.0,18000.0,Cash
+1043,2026-05-05,,Ilorin,Webcam,2.0,22000.0,Card
+1044,2026-05-07,Chika Nwosu,Enugu,Wireless Mouse,1.0,8500.0,Transfer
+1045,2026-05-09,Samuel James,Lagos,Keyboard,2.0,14500.0,Cash
+1046,2026-05-11,Zainab Musa,Kano,Laptop Stand,1.0,12000.0,Card
+1047,2026-05-14,Peter Ade,Ibadan,USB Cable,3.0,2500.0,Transfer
+1048,2026-05-17,Grace Eze,Abuja,Flash Drive,4.0,4500.0,Cash
+1049,2026-05-20,David Obi,Lagos,Headphones,1.0,18000.0,Card
+1050,2026-05-23,Aisha Lawal,Ilorin,Wireless Mouse,,8500.0,Transfer
+1051,2026-06-02,Kemi Adebayo,Lagos,Laptop Stand,1.0,12000.0,Card
+1052,2026-06-04,Ibrahim Sani,Kano,Webcam,1.0,22000.0,Transfer
+1053,2026-06-06,Ngozi Okeke,Enugu,USB Cable,8.0,2500.0,Cash
+1054,2026-06-08,Emeka Udo,Abuja,Headphones,2.0,18000.0,Card
+1055,2026-06-10,Fatima Ali,Lagos,Flash Drive,3.0,4500.0,Transfer
+1056,not recorded,John Ojo,Ibadan,Wireless Mouse,1.0,8500.0,Cash
+1057,2026-06-15,Bisi Akin,Ilorin,Keyboard,2.0,14500.0,Card
+1058,2026-06-18,Musa Garba,Kano,Laptop Stand,1.0,12000.0,Transfer
+1059,2026-06-21,Rita James,Enugu,Webcam,1.0,22000.0,
+1060,2026-06-24,Ola Fash,Lagos,Headphones,2.0,18000.0,Card
+1006,2026-01-10,Zainab Musa,Kano,Flash Drive,4.0,4500.0,Cash
